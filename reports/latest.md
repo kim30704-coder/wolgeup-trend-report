@@ -1,44 +1,25 @@
-# 돈케미 트렌드 리포트 — 2026-12-30 (수)
+# 돈케미 트렌드 리포트 — 2026-12-31 (목)
 
-생성 시각: 11:38 KST · 숫자는 모두 추정치예요.
+생성 시각: 11:33 KST · 숫자는 모두 추정치예요.
 
 ## 오늘의 요약
-- 네이버 검색 상승: 연말정산(+43%), 배당주(+23%), 퇴사(+22%)
-- 유튜브 검색 상승: AI 직업(+133%), 연말정산(+41%)
-- 이번 주 최대 아웃라이어: 「서장훈이 건네는 불편한 위로 #동기부여 #인생명언 #자기계발 #자기계발명언 #서장훈 #서장훈명언 #shorts」 구독자의 682배 조회
-- 채널과 연관된 급상승 검색어: 성과급, 국민건강보험공단, 하이닉스 배당금
-
-## 오늘 노려볼 주제 후보
-검색량이 오르고 있고, 실제로 터진 영상이 있는 주제부터 정렬했어요.
-
-**1. 연말정산** (네이버 검색 +43%)
-- 터진 영상: [따로 살아도 됩니다 연말정산 부모님 공제](https://www.youtube.com/shorts/IFP5e21yYVc) · 3.8만회 · 구독자의 38배
-- 터진 영상: [2026년 트릭컬 연말정산 [트릭컬 팬메이드]](https://www.youtube.com/shorts/cK1AN6AuDvA) · 6.2만회 · 구독자의 23배
-- 터진 영상: [중2 자퇴생의 새해 목표 #자퇴생 #자퇴 #새해목표 #연말정산 #갓생 #productivity #motivation](https://www.youtube.com/shorts/5ixGf3Ywk3w) · 1.5만회 · 구독자의 15배
-
-**2. 배당주** (네이버 검색 +23%)
-- 터진 영상: [S&P500·나스닥100에 배당 ETF 섞어 5년, 오히려 수익이 더 적었다? ∣ 배당다우존스 SCHD](https://www.youtube.com/watch?v=EXo0UpWgxKM) · 9.2만회 · 구독자의 88배
-- 터진 영상: [내년 새 ISA 나오면 통장 2개로 나누세요 (미국 ETF vs 국내 배당주)](https://www.youtube.com/watch?v=NZFMQhr2wbo) · 1.8만회 · 구독자의 18배
-- 터진 영상: [3년 만에 내린 솔직한 결론 #배당투자 #배당은퇴 #경제적자유 #파이어족 #월배당 #고배당주 #주식투자 #재테크#노후준비#배당금생활  #SCHD #JEPI #JEPQ](https://www.youtube.com/watch?v=OAgABltuVmY) · 8.6만회 · 구독자의 9배
-
-**3. 퇴사** (네이버 검색 +22%)
-- 터진 영상: [아내가 퇴사하고 싶다던 밤, 엑셀을 켰다](https://www.youtube.com/shorts/mpMpSR7bfvA) · 35.1만회 · 구독자의 77배
-- 터진 영상: [둘째 갖고 퇴사하겠다는 딸, 엄마와 달리 함익병이 말리지 않은 이유](https://www.youtube.com/shorts/XnCTkSgMX40) · 7.6만회 · 구독자의 76배
-- 터진 영상: [퇴사할게요 현실 #퇴사 #퇴사취소 #직장인공감 #직장인 #회사생활 #사장님 #현실공감 #텅장 #쇼츠 #릴스 #숏폼 #웃긴영상 #코미디 #AI영상 #shorts](https://www.youtube.com/shorts/wUi-H84O1H4) · 7.4만회 · 구독자의 74배
+- 유튜브 검색 상승: AI 직업(+56%), 연말정산(+27%)
+- 이번 주 최대 아웃라이어: 「서장훈이 건네는 불편한 위로 #동기부여 #인생명언 #자기계발 #자기계발명언 #서장훈 #서장훈명언 #shorts」 구독자의 813배 조회
+- 채널과 연관된 급상승 검색어: 한경
 
 ## 1. 구글 급상승 검색어 (한국)
 | 순위 | 검색어 | 검색량 | 채널 연관 | 관련 뉴스 |
 |---|---|---|---|---|
-| 1 | 성과급 | 1000+ | ✅ 연봉 | [신한은행 올해 성과급 350%+α…최대 520% 전망](https://www.yna.co.kr/view/AKR20261229135800002) |
-| 2 | 무기 | 200+ |  | [방사청, 연구개발 기술평가 배점 80→90점…저가 경쟁 막는다](https://www.yna.co.kr/view/AKR20261230046800504) |
-| 3 | 국민건강보험공단 | 1000+ | ✅ 월급 | ["건보공단, 5·6급을 4급으로 계산해 인건비 5천192억 과다집행"](https://www.yna.co.kr/view/AKR20261229077800001) |
-| 4 | 하이닉스 배당금 | 200+ | ✅ 배당 | [신한증권, '삼전·닉스' 목표가↓…"메모리 현물 가격 하락"](https://www.yna.co.kr/view/AKR20261230025500008) |
-| 5 | 제주대 총학생회 장 | 500+ |  | [제주대 총학생회장 사상 첫 탄핵…출석 579명 중 441명 찬성](https://www.yna.co.kr/view/AKR20261230004800056) |
-| 6 | 블레이크 스넬 | 200+ |  | [Abdul El-Sayed 'sad' Tarik Skubal left T](https://www.freep.com/story/sports/mlb/tigers/2026/12/28/detroit-tigers-abdul-ey-sayed-tarik-skubal-mlb-lockout/93403144007/) |
-| 7 | 오윤아 | 500+ |  | [오윤아, 버스 사고 후 뒤바뀐 인생…재벌가 며느리 됐다 (금지된 여자)](https://sports.donga.com/ent/article/all/20261229/135287392/1) |
-| 8 | 경유 | 500+ |  | ["정부는 공만 챙기고 기업 배려는 없어 … 시장 기능 왜곡한 석유 최고가](https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050069.html) |
-| 9 | 대동기어 | 100+ |  | [진보당 경남도당 "대동발 연쇄도산 위기…정부·경남도 나서야"](https://www.yna.co.kr/view/AKR20261230076900052) |
-| 10 | 이란 | 200+ |  | [국회 문턱넘은 청해부대 확대안…軍, 현지협조단 파견 등 준비](https://www.yna.co.kr/view/AKR20261229178100504) |
+| 1 | 연휴 | 500+ |  | [새해 연휴 뭐 먹고 어디 갈까…'소원 돌탑'부터 복 담은 먹거리까지](https://www.mt.co.kr/living/2026/12/31/2026123110254948488) |
+| 2 | 캄보디아 | 500+ |  | ['캄보디아 마약왕' 등 구속 송치…180억원대 밀반입·유통](https://www.yna.co.kr/view/AKR20261231059000065) |
+| 3 | 차태현 | 200+ |  | [‘국민 여동생’ 문근영, 연기 이어 22년 만 예능 신인상](https://www.donga.com/news/Entertainment/article/all/20261231/135296255/1) |
+| 4 | 이상일 | 100+ |  | [용인시, 민선 9기 공약사업 206건 확정](https://www.yna.co.kr/view/AKR20261231049700061) |
+| 5 | 굿파트너 | 5000+ |  | ['굿파트너2' 시청률 17.5%·화제성 1위 석권…시즌1 최고 기록까지 ](http://www.jemin.com/news/articleView.html?idxno=856283) |
+| 6 | 한경 | 2000+ | ✅ 주식 | ['6월에 안 팔길 잘했다' 환호…1년새 408% 폭등한 회사](https://www.hankyung.com/article/2026123018451) |
+| 7 | 북구 | 200+ |  | [대구북구, 교통사고 잦은 교차로 4곳 개선…3.7억 투입](https://www.newsis.com/view/NISX20261230_0003929495) |
+| 8 | happy new year | 100+ |  | [Happy New Year? Why you feel sad on New ](https://www.usatoday.com/story/life/health-wellness/mental-health/why-do-i-feel-so-sad-on-new-years-eve/93024855007/) |
+| 9 | 리그 오브 레전드 챔피언스 코리아 | 2000+ |  | [[단독] 디플러스 기아, 자체 매각 실패…LCK 매각 작업 돌입](https://news.sbs.co.kr/news/endPage.do?news_id=N1008917140) |
+| 10 | 타일러 오스틴 | 200+ |  | ['깜짝, 미국 복귀' 홈런타자 오스틴, 아시아 떠나 친정팀 양키스와 마이](https://www.chosun.com/sports/world-baseball/2026/12/31/G44DKOJSMEYDCOJUMY2WENDCGE/) |
 
 ## 2. 유튜브 아웃라이어 (최근 7일)
 배수 = 조회수 ÷ 채널 구독자 수(1천 명 미만 채널은 1천으로 계산). 높을수록 채널 힘이 아니라 주제·제목·썸네일이 먹힌 영상이에요.
@@ -46,95 +27,77 @@
 ### 롱폼
 | 배수 | 조회수 | 하루 평균 | 구독자 | 제목 | 채널 |
 |---|---|---|---|---|---|
-| 543.6배 | 192.4만 | 28.6만 | 3.5천 | ["피할 길은 없습니다" 그래도 살아남는 사람들은 이렇게 준비합니다 (전 구글X 임원 모 가댓)](https://www.youtube.com/watch?v=rs9siIYjjo0) | 새벽두시반 |
-| 111.2배 | 21.2만 | 3.7만 | 1.9천 | [약혼녀 배신에 말없이 떠난 핵심 인재, 개발팀 7명 전원 이직... 공장 올스톱부터 상장폐지 위기까지 통쾌한 사이다 복수 합본💥💼 ∣ 전편 몰아보기 ∣ AI드라마 [ENG SUB]](https://www.youtube.com/watch?v=bOC2beNGgWw) | Dreamina 반전픽 |
-| 106.3배 | 10.6만 | 1.6만 | 631 | [코로나 때 서울 전세 빼서 마당 있는 타운하우스 산 30대 부부의 삶.](https://www.youtube.com/watch?v=GmE40VsSUqY) | 인생역전 |
-| 97.6배 | 10.2만 | 1.8만 | 1.0천 | [S&P500·나스닥100 5년 모아 보니 결국 똑같다? ∣ ETF 분산투자](https://www.youtube.com/watch?v=zrAYBkHAMVw) | 친절한 ETF |
-| 95.0배 | 9.5만 | 2.7만 | 41 | [톱스타 38명이 유재석의 유튜브에 몰려든 진짜 이유](https://www.youtube.com/watch?v=XFHt9SpfyXE) | 돈의이면 |
-| 92.9배 | 60.6만 | 14.8만 | 6.5천 | [AI 시대에 뭐가 귀해지나, 13초 말문 막힌 머스크가 흘린 두 글자 (제프리 힌턴 외)](https://www.youtube.com/watch?v=WANmLrrPtj4) | 경제추적자 |
-| 88.3배 | 9.2만 | 3.4만 | 1.0천 | [S&P500·나스닥100에 배당 ETF 섞어 5년, 오히려 수익이 더 적었다? ∣ 배당다우존스 SCHD](https://www.youtube.com/watch?v=EXo0UpWgxKM) | 친절한 ETF |
-| 57.7배 | 8.5만 | 1.5만 | 1.5천 | [생각지 못한 스카웃 제안 받고 이직을 결심했어요  ∣ 스카웃로그 EP.01](https://www.youtube.com/watch?v=HSG9nHfxKnQ) | 리멤버 Remember |
-| 36.0배 | 45.0만 | 10.0만 | 1.2만 | [직장인 부업 배민 B마트 알바🔥 일일크루 A to Z (지원방법 ・ 하는 일 ・ 옷차림 ・ 준비물 ・ 급여 ・ 쿠팡이랑 비교 ・ 찐후기)](https://www.youtube.com/watch?v=GQ2Mns4mAuQ) | 악착이 |
-| 34.6배 | 3.5만 | 1.1만 | 292 | [사표 던지던 날 ∣ 70년 개띠, 56세 33년 직장생활의 마침표](https://www.youtube.com/watch?v=HW8-8LnQJ84) | 루시 Talk Talk |
-| 28.7배 | 4.2만 | 7.3천 | 1.5천 | [대행사→인하우스→유통 대기업, 사실 계획한 이직이 아니었어요 ∣ 스카웃로그 EP.02](https://www.youtube.com/watch?v=I1Q1RfyWh0c) | 리멤버 Remember |
-| 26.8배 | 9.1만 | 1.6만 | 3.4천 | [이 부업 아직 99%는 모릅니다ㅣAI로 드라마 영상 자동 편집해서 30억 번 49살 백수아빠 (수익인증)](https://www.youtube.com/watch?v=BRNwyQX5rvc) | 두번째기회 |
-| 26.6배 | 13.3만 | 2.0만 | 5.0천 | [첫 수익이 났습니다!!!!!!(feat. 쓰리콤보 패밀리)](https://www.youtube.com/watch?v=HzJOBO0n3Eo) | 신규진입 |
-| 26.2배 | 3.9만 | 6.7천 | 1.5천 | [8년 차 HR 담당자의 첫 이직, 경력 정리만 해도 좋은 제안을 받을 수 있어요 ∣ 스카웃로그 EP.06](https://www.youtube.com/watch?v=vPXDYA3nCH4) | 리멤버 Remember |
-| 25.7배 | 2.6만 | 3.5만 | 260 | [주담대 이자 한계선 3 5%, 영끌족 앞날을 바꿀 냉혹한 시나리오 3가지](https://www.youtube.com/watch?v=hp1D1kVr6u0) | 경제이슈해설 |
+| 108.4배 | 10.8만 | 2.4만 | 46 | [톱스타 38명이 유재석의 유튜브에 몰려든 진짜 이유](https://www.youtube.com/watch?v=XFHt9SpfyXE) | 돈의이면 |
+| 106.0배 | 23.2만 | 3.4만 | 2.2천 | [약혼녀 배신에 말없이 떠난 핵심 인재, 개발팀 7명 전원 이직... 공장 올스톱부터 상장폐지 위기까지 통쾌한 사이다 복수 합본💥💼 ∣ 전편 몰아보기 ∣ AI드라마 [ENG SUB]](https://www.youtube.com/watch?v=bOC2beNGgWw) | Dreamina 반전픽 |
+| 96.9배 | 64.6만 | 12.7만 | 6.7천 | [AI 시대에 뭐가 귀해지나, 13초 말문 막힌 머스크가 흘린 두 글자 (제프리 힌턴 외)](https://www.youtube.com/watch?v=WANmLrrPtj4) | 경제추적자 |
+| 93.1배 | 10.8만 | 1.6만 | 1.2천 | [S&P500·나스닥100 5년 모아 보니 결국 똑같다? ∣ ETF 분산투자](https://www.youtube.com/watch?v=zrAYBkHAMVw) | 친절한 ETF |
+| 82.5배 | 9.6만 | 2.6만 | 1.2천 | [S&P500·나스닥100에 배당 ETF 섞어 5년, 오히려 수익이 더 적었다? ∣ 배당다우존스 SCHD](https://www.youtube.com/watch?v=EXo0UpWgxKM) | 친절한 ETF |
+| 70.0배 | 10.3만 | 1.5만 | 1.5천 | [생각지 못한 스카웃 제안 받고 이직을 결심했어요  ∣ 스카웃로그 EP.01](https://www.youtube.com/watch?v=HSG9nHfxKnQ) | 리멤버 Remember |
+| 46.1배 | 4.6만 | 2.7만 | 263 | [주담대 이자 한계선 3 5%, 영끌족 앞날을 바꿀 냉혹한 시나리오 3가지](https://www.youtube.com/watch?v=hp1D1kVr6u0) | 경제이슈해설 |
+| 41.1배 | 4.1만 | 6.1천 | 496 | ["생활비는 반반이 공평하잖아" 월급 412만 원 아내와 268만 원 남편, 결혼 1년 뒤](https://www.youtube.com/watch?v=5DVRko8NRfg) | 나도그랬툰 |
+| 39.0배 | 49.1만 | 9.0만 | 1.3만 | [직장인 부업 배민 B마트 알바🔥 일일크루 A to Z (지원방법 ・ 하는 일 ・ 옷차림 ・ 준비물 ・ 급여 ・ 쿠팡이랑 비교 ・ 찐후기)](https://www.youtube.com/watch?v=GQ2Mns4mAuQ) | 악착이 |
+| 35.1배 | 5.2만 | 7.7천 | 1.5천 | [대행사→인하우스→유통 대기업, 사실 계획한 이직이 아니었어요 ∣ 스카웃로그 EP.02](https://www.youtube.com/watch?v=I1Q1RfyWh0c) | 리멤버 Remember |
+| 35.1배 | 3.5만 | 8.6천 | 301 | [사표 던지던 날 ∣ 70년 개띠, 56세 33년 직장생활의 마침표](https://www.youtube.com/watch?v=HW8-8LnQJ84) | 루시 Talk Talk |
+| 32.1배 | 4.7만 | 7.0천 | 1.5천 | [8년 차 HR 담당자의 첫 이직, 경력 정리만 해도 좋은 제안을 받을 수 있어요 ∣ 스카웃로그 EP.06](https://www.youtube.com/watch?v=vPXDYA3nCH4) | 리멤버 Remember |
+| 26.5배 | 2.7만 | 5.8천 | 666 | [20대 내집마련 룸투어🏡 ∣ 준신축 35평 리모델링 후기](https://www.youtube.com/watch?v=qKpV99DAq1A) | 제인Jane |
+| 26.4배 | 9.1만 | 1.4만 | 3.5천 | [이 부업 아직 99%는 모릅니다ㅣAI로 드라마 영상 자동 편집해서 30억 번 49살 백수아빠 (수익인증)](https://www.youtube.com/watch?v=BRNwyQX5rvc) | 두번째기회 |
+| 17.1배 | 2.0만 | 1.7만 | 1.2천 | [퇴사한 40대가 직접 경험한 이직(재취업) 시장의 냉혹한 현실](https://www.youtube.com/watch?v=oqd_ZYW8mCo) | 자유일기 |
 
 ### 쇼츠
 | 배수 | 조회수 | 하루 평균 | 구독자 | 제목 | 채널 |
 |---|---|---|---|---|---|
-| 682.3배 | 68.2만 | 16.9만 | 528 | [서장훈이 건네는 불편한 위로 #동기부여 #인생명언 #자기계발 #자기계발명언 #서장훈 #서장훈명언 #shorts](https://www.youtube.com/shorts/mN1UchvaMl4) | 오늘한마디(Oneulhanmadi) |
-| 649.8배 | 65.0만 | 16.0만 | 949 | [회사에 이런 사람 꼭 한 명 있습니다.](https://www.youtube.com/shorts/ilw0dk7yhAY) | 레이턴트룸 |
-| 607.2배 | 60.7만 | 9.1만 | 465 | [interview skills upgraded lol Comment “app” for the link. #interviewpilot #interviewpilotpartner](https://www.youtube.com/shorts/dgJFz09dmSM) | MV |
-| 390.6배 | 51.2만 | 9.5만 | 1.3천 | [Ghar mat kharidna, agle ek saal tak! AI is Real ∣ Jobs, Housing & UBI](https://www.youtube.com/shorts/gAB7aYL80Xk) | ASD |
-| 310.1배 | 31.0만 | 4.8만 | 114 | [She Prepared For The Interview Differently 💀 #shorts #parakeetaipartner #interview #careeradvice #ai](https://www.youtube.com/shorts/mg92MobbszM) | Nikita singh |
-| 251.5배 | 25.2만 | 5.3만 | 587 | [Interview-க்கு லேட்... ஆனா இவர் நின்னாரு! 😳 கடைசியில் TWIST ∣ Tamil AI Short Film #shorts](https://www.youtube.com/shorts/FqawEdHBMWY) | AI Heart Couple |
-| 218.8배 | 33.5만 | 5.2만 | 1.5천 | [Should you pay for an AI course?](https://www.youtube.com/shorts/0SKX_s-36Uc) | Yash Yogeshwara |
-| 213.0배 | 21.3만 | 3.2만 | 493 | [ChatGPT became my teammate 😭Comment “app” for the link. #chatgpt #careerhelp #trending #reels](https://www.youtube.com/shorts/a2d18HzHXsM) | Jyoti Soni |
-| 189.8배 | 19.0만 | 20.5만 | 503 | [Ye AI sirf UPSC aspirants ke liye bana hai 🤯 #UPSC #Shorts](https://www.youtube.com/shorts/UVs-0mBpWkg) | UPSC with Radhika |
-| 189.6배 | 47.8만 | 7.9만 | 2.5천 | [대한민국 여자 인생 요약](https://www.youtube.com/shorts/piPNVhElggI) | 굳세어라유니씨 |
-| 173.0배 | 17.3만 | 2.5만 | 312 | [😂 ये तो गजबे खेला हो गया  #AI ने आपस मे शादी तक कर ली #viral #trending #shorts #hearttouchingstory](https://www.youtube.com/shorts/g5DshrCe9b4) | KyaViralHi |
-| 163.7배 | 16.4만 | 3.0만 | 240 | [월매출 5억 원 주유소, 사장님은 얼마나 벌까? ⛽](https://www.youtube.com/shorts/KPjbCSDlx2k) | 돈의무게 |
-| 137.4배 | 13.7만 | 2.5만 | 712 | [알상무 유튜브 ∣ 2027년 투자 전략 ∣ 알상무 포트폴리오 ∣ 알상무 당일전략](https://www.youtube.com/shorts/ENI8vgTvo-A) | 주식한걸음 |
-| 107.2배 | 55.6만 | 34.1만 | 5.2천 | [좋은 사람이 내 곁을 떠나는 이유](https://www.youtube.com/shorts/CR0j-5lTkGA) | 힐링부스터 |
-| 88.2배 | 8.8만 | 1.3만 | 195 | [자녀 아파트 증여 vs 저가양도, 세금 가르는 엑셀 칸 2개｜증여세 양도세](https://www.youtube.com/shorts/lQPgO264Oi8) | 이진석의 절세테이블[다봄] |
+| 813.2배 | 81.3만 | 16.2만 | 707 | [서장훈이 건네는 불편한 위로 #동기부여 #인생명언 #자기계발 #자기계발명언 #서장훈 #서장훈명언 #shorts](https://www.youtube.com/shorts/mN1UchvaMl4) | 오늘한마디(Oneulhanmadi) |
+| 672.3배 | 67.2만 | 13.3만 | 991 | [회사에 이런 사람 꼭 한 명 있습니다.](https://www.youtube.com/shorts/ilw0dk7yhAY) | 레이턴트룸 |
+| 631.5배 | 63.1만 | 15.5만 | 707 | [서장훈이 말하는 부자가 되는 법 #동기부여 #울림 #인생명언 #자기계발 #서장훈 #서장훈명언 #부자가되는법 #노력 #shorts](https://www.youtube.com/shorts/lelOoNzuuZo) | 오늘한마디(Oneulhanmadi) |
+| 398.9배 | 53.8만 | 8.4만 | 1.4천 | [Ghar mat kharidna, agle ek saal tak! AI is Real ∣ Jobs, Housing & UBI](https://www.youtube.com/shorts/gAB7aYL80Xk) | ASD |
+| 293.9배 | 29.4만 | 5.1만 | 654 | [Interview-க்கு லேட்... ஆனா இவர் நின்னாரு! 😳 கடைசியில் TWIST ∣ Tamil AI Short Film #shorts](https://www.youtube.com/shorts/FqawEdHBMWY) | AI Heart Couple |
+| 280.2배 | 133.4만 | 29.1만 | 4.8천 | [AI Ke Zamane Mein Kaun Tikega 🤖 Degree Ya EQ  Vikas Divyakirti Sir](https://www.youtube.com/shorts/74xfPJkceY8) | Jeevan Darshan by Dr Vikas Divyakirti Sir |
+| 269.9배 | 27.0만 | 10.3만 | 288 | [this generation is on next level ☠️ #parakeetaipartner #genzhumor #ai #interviewtips #jobsearch](https://www.youtube.com/shorts/By0gHnS7hvQ) | Jobhunter.ashu1 |
+| 237.3배 | 23.7만 | 12.4만 | 712 | [Ye AI sirf UPSC aspirants ke liye bana hai 🤯 #UPSC #Shorts](https://www.youtube.com/shorts/UVs-0mBpWkg) | UPSC with Radhika |
+| 187.1배 | 33.7만 | 11.4만 | 1.8천 | [Free AI Course by Government of India With Certificate (2027)#shorts](https://www.youtube.com/shorts/mzbkf5WclW8) | Onlyaitools |
+| 169.0배 | 16.9만 | 2.6만 | 260 | [월매출 5억 원 주유소, 사장님은 얼마나 벌까? ⛽](https://www.youtube.com/shorts/KPjbCSDlx2k) | 돈의무게 |
+| 147.6배 | 23.3만 | 4.0만 | 1.6천 | [15 years in IT sector gone ∣ AI layoff ∣ What Now? #ailayoffs #itjobs #nojobs #layoffs #itsector](https://www.youtube.com/shorts/s_5yF53iyiE) | Life With Deep |
+| 139.2배 | 13.9만 | 2.1만 | 714 | [알상무 유튜브 ∣ 2027년 투자 전략 ∣ 알상무 포트폴리오 ∣ 알상무 당일전략](https://www.youtube.com/shorts/ENI8vgTvo-A) | 주식한걸음 |
+| 127.7배 | 12.8만 | 3.2만 | 418 | [통장에 얼마 있으면 한 달 이자 얼마?](https://www.youtube.com/shorts/ONfpSvsZuLE) | 통계중독 |
+| 124.4배 | 77.2만 | 29.4만 | 6.2천 | [좋은 사람이 내 곁을 떠나는 이유](https://www.youtube.com/shorts/CR0j-5lTkGA) | 힐링부스터 |
+| 99.9배 | 62.1만 | 20.0만 | 6.2천 | [자존감 낮은 사람, 필수 시청 !!](https://www.youtube.com/shorts/tKmFwhTN5Sw) | 힐링부스터 |
 
 ### 터진 영상 제목 패턴 (상위 30개)
-- 평균 길이 52자 · 숫자 포함 40% · 금액 포함 7% · 따옴표 10% · TOP N/가지 7% · 물음표 17% · 말줄임 7%
-- 자주 나온 단어: AI(6), 2027년(3), 자기계발(2), 동기부여(2), 사람(2), app(2), interview(2), Comment(2), link(2), Interview(2), trending(2), P500(2), 5년(2), ETF(2), 인생명언(1)
+- 평균 길이 48자 · 숫자 포함 53% · 금액 포함 7% · 따옴표 0% · TOP N/가지 7% · 물음표 23% · 말줄임 7%
+- 자주 나온 단어: AI(8), 자기계발(3), 동기부여(3), 사람(3), 2027년(3), 얼마(3), 인생명언(2), 서장훈이(2), 서장훈(2), 서장훈명언(2), is(2), ETF(2), P500(2), 5년(2), 자기계발명언(1)
 
 API 사용량: 약 3227 / 10,000
 
 ## 3. 네이버 검색량 추이
-기간 2026-11-04 ~ 2026-12-29 · 변화율 = 최근 14일 평균 vs 그 전 14일 · 기준 대비 = '재테크' 검색량을 100으로 볼 때
-
-| 키워드 | 신호 | 변화율 | 기준 대비 | 추이(최근 4주) |
-|---|---|---|---|---|
-| 연말정산 | ⬆ 상승 · 최고치 근처 | +43% | 4177 | ▃▃▃▄▄▃▅▆▄▄▅▄▃█ |
-| 배당주 | ⬆ 상승 | +23% | 177 | ▅▄▄▆▅▃▅▆▄▅▆▇▄█ |
-| 퇴사 | ⬆ 상승 | +22% | 120 | ▆▅▅▅▅▄▆▆▇▇█▆▄▇ |
-| 퇴사·이직 연말정산 | 보합 | +11% | 84 | ▄▄▄▅▅▃▄▆▃▄▅▄▃█ |
-| 유튜브 수익 | 보합 | +10% | 103 | ▆▅▇▆▇▆▇▇▆█▇▆▆▇ |
-| 자격증 | 보합 | +7% | 749 | ▅▄▅▆▅▄▆▆█▆▆▄▄▆ |
-| AI 일자리 | 보합 | +7% | 31 | ▇▅▆▆▄▄▆▅▅█▇▅▅▆ |
-| 생활비 | 보합 | +2% | 576 | ▆▅▆▆▅▅▆▆▅▅▆▅▆█ |
-| 연봉 실수령액 | 보합 | -0% | 1357 | ▇▅▅▇▇▄▇▇▅▅▇▆▄█ |
-| 이직 | 보합 | -8% | 89 | ▇▅▆▇▇▅█▇▆▆▇▅▄▇ |
-| 스마트스토어 | 보합 | -9% | 10213 | ▇▅▆▇▇▄█▇▅▆▇▅▄▇ |
-| 전세 | 보합 | -10% | 1007 | ▇▆▇▇▇▅█▇▆▆▇▅▅▆ |
-| 신혼·맞벌이 생활비 | 보합 | -11% | 6 | ▆▄▆▇▄▄▆▅▃▅▄▆▄█ |
-| 동기부여 | 보합 | -14% | 342 | ▇▅▇█▇▅▇▆▅▆▆▅▅▇ |
-| 미국 ETF | 보합 | -14% | 4568 | █▅▃▆▇▃▅▇▆▃▆▄▂▄ |
-| 주택담보대출 | 보합 | -15% | 1443 | ▇▅▆▇█▅▇▇▅▆▆▄▄▇ |
-| 직장생활 | 보합 | -15% | 4 | ▅▂▄▅▇▃▃█▆▂▃▁▃▂ |
-| 청약 | 보합 | -18% | 678 | █▄▆▆▅▃▇▅▄▅▅▃▃▆ |
-| 환율 | 보합 | -21% | 287419 | █▆▅▇▆▃▇▇▅▄▆▄▂▆ |
-| 직장인 부업 | 보합 | -22% | 55 | ▆▅▆▇▆▄█▆▅▅▅▃▄▆ |
-| 국내 주식 | 보합 | -28% | 166102 | █▅▄▇▇▁▇▇▄▃▆▃▁▅ |
-| 비트코인 | ⬇ 하락 | -66% | 33494 | ▃█▇▃▂▂▂▂▂▂▂▁▁▁ |
 
 ## 4. 유튜브 검색 추이 (구글 트렌드 'YouTube 검색')
 기간 today 3-m · 변화율 = 최근 2주 vs 그 전 2주 · 기준 대비 = '연봉' 평균을 100으로 볼 때 · 유튜브에서 실제로 검색하는 양이라 네이버와 다를 수 있어요
 
 | 키워드 | 신호 | 변화율 | 기준 대비 | 추이(최근 4주) | 유튜브에서 같이 급상승한 검색어 |
 |---|---|---|---|---|---|
-| AI 직업 | 🔥 급상승 | +133% | 21 | ▄▁▁▄▁█████████ | ai 가 대체 할 수 없는 직업(+60%) |
-| 연말정산 | ⬆ 상승 | +41% | 82 | ▃▃▅▅▄▄▅▅▅▅▅▅▆█ | 고향 사랑 기부 제 연말 정산(급등), 고향 사랑 기부 제(급등), 퇴사 자 연말 정산 하는 법(급등) |
-| 이직 | 보합 | +0% | 47 | ▇▆▆▆▅▇▆▆▆█▆▅▇▅ | 이직 확인서 없이 실업 급여(급등), 이직 연말 정산(+4,950%) |
-| 생활비 | 보합 | +0% | 31 | ▆▆█▆▄█▄▄▄▆█▆█▆ | 마이너스 통장(급등), 은퇴(+80%) |
-| 유튜브 수익 | 보합 | +0% | 32 | ▅▅█▅▅▃▅▅▅▅▅▅▅▅ | - |
-| 자격증 | 보합 | -6% | 152 | ▆▆██▇█▇▇▆█▆▅▇▇ | 쿠리 만쥬 술 자격증(급등), 제초 자격증(+400%), 치이 카와 제초 자격증(+350%) |
-| 재테크 | 보합 | -7% | 69 | ▆▆█▆▅▆▆▆▅▆▆▅▆▆ | 재테크 방법(+50%) |
-| 퇴사 | 보합 | -9% | 558 | ▇█▆▆▇▆▅▆▇▅▅▆▅▇ | 젠슨 황 퇴사 할게요(급등), 퇴사 할게요 노래(+400%), 퇴사 할게요(+250%) |
-| 주식 | 보합 | -12% | 1628 | █▅▇▇▆▆▇▆▄▇▆▅▆▇ | 주식 애 소리(+180%), ai 주식(+50%) |
-| 스마트스토어 | 보합 | -16% | 27 | ▇▂█▇▆▇▇▅▅▆▆▄▅▇ | 스마트 스토어(100), 네이버 스마트 스토어(15), 스마트 스토어 창업(9) |
-| 청약 | 보합 | -16% | 57 | ▆▅▆▆▆█▆▅▄▆▆▅▆▆ | lh 청약 플러스(급등), 11 월 공모주 청약 일정(급등), 광교 청약(급등) |
-| 부업 | ⬇ 하락 | -41% | 206 | ▅▅█▇▆▆▅▄▃▄▄▃▄▄ | 주부 부업(+250%), 온라인 부업(+50%) |
-| 비트코인 | ⬇ 하락 | -49% | 680 | ▇█▄▃▃▂▃▂▂▃▂▂▂▂ | - |
-| 미국 ETF | ⬇ 하락 | -50% | 3 | ▁█▁█▁▁▁▁▁▁▁▁▁█ | 미국 단기 채권 etf(급등), 미국 에너지 etf(급등), 미국 회사채 etf(+3,850%) |
-| AI 자격증 | ⬇ 하락 | -100% | 0 | ▁▁█▁▁▁▁▁▁▁▁▁▁▁ | - |
+| AI 직업 | 🔥 급상승 | +56% | 21 | ▁█▄█▄█▄███████ | ai 가 대체 할 수 없는 직업(급등), ai 대체 직업 순위(급등) |
+| 연말정산 | ⬆ 상승 | +27% | 87 | ▃▄▅▅▅▅▆▅▅▅▅▅▇█ | 연말 정산 꿀팁(급등), 고향 사랑 기부 제(급등), 홈택스 연말 정산 방법(급등) |
+| 생활비 | 보합 | +14% | 35 | ▆██▄▄█▄▄▆█▆███ | 노후 생활비(100), 한달 생활비(48), 생활비 대출(31) |
+| 이직 | 보합 | +4% | 45 | ▅▅▆▅▅▆▅▅█▆▄▅▆▄ | 이직 로그 팝업(+3,000%) |
+| AI 자격증 | 보합 | +0% | 0 |  | - |
+| 유튜브 수익 | 보합 | +0% | 32 | ██████████████ | - |
+| 퇴사 | 보합 | -2% | 585 | ▇▆▅▆▆▅▅▆▅▅▅▅▅█ | 퇴사 할게요 노래(+400%), 퇴사 할게요(+200%) |
+| 자격증 | 보합 | -7% | 154 | ▅▆█▆▆▇▇▆▆▇▅▅▇▆ | 하치 와 레 제초 자격증(급등), 쿠리 만쥬 술 자격증(급등), 제초 자격증(+400%) |
+| 청약 | 보합 | -11% | 56 | ▄▆▆▆▅█▅▄▅▅▅▅▅▅ | 반포 124(급등), 11 월 공모주 청약 일정(급등), 광교 청약(급등) |
+| 재테크 | 보합 | -13% | 68 | ▅▅█▅▅▅▅▄▅▅▄▅▅▅ | 재테크 방법(+50%) |
+| 주식 | 보합 | -15% | 1589 | ▆▆▇█▅▇▇▅▆▇▅▅▇▆ | 주식 애 소리(+160%), ai 주식(+50%), 미국 주식 실시간(+40%) |
+| 스마트스토어 | 보합 | -20% | 26 | ▆▆▆▇▄█▆▄▅▆▅▄▅▅ | 신 사임당 스마트 스토어(급등) |
+| 부업 | ⬇ 하락 | -38% | 207 | ▅▆█▆▅▆▄▃▄▄▄▃▄▄ | 주부 부업(+200%), 온라인 부업(+50%) |
+| 비트코인 | ⬇ 하락 | -41% | 701 | █▄▃▃▂▃▂▂▂▂▂▂▂▃ | - |
+| 미국 ETF | ⬇ 하락 | -50% | 3 | █▁▁█▁▁▁▁▁▁▁▁▁█ | 미국 회사채 etf(+3,900%), 미국 국채 etf(+50%) |
+
+## 경고
+- 네이버 API HUB 오류 400: {"error":{"errorCode":500,"message":"검색 트렌드 API 호출 오류"}}
+- 네이버 API HUB 오류 400: {"error":{"errorCode":500,"message":"검색 트렌드 API 호출 오류"}}
+- 네이버 API HUB 오류 400: {"error":{"errorCode":500,"message":"검색 트렌드 API 호출 오류"}}
+- 네이버 API HUB 오류 400: {"error":{"errorCode":500,"message":"검색 트렌드 API 호출 오류"}}
+- 네이버 API HUB 오류 400: {"error":{"errorCode":500,"message":"검색 트렌드 API 호출 오류"}}
+- 네이버 API HUB 오류 400: {"error":{"errorCode":500,"message":"검색 트렌드 API 호출 오류"}}
 
 ---
 데이터: Google Trends 급상승 RSS · YouTube Data API v3 · NAVER API HUB 검색어 트렌드 · Google Trends YouTube 검색
